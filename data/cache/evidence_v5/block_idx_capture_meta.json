@@ -1,29 +1,29 @@
 {
   "announcement_rows": 10,
-  "captured_at": "2026-11-28T07:10:14.964465+07:00",
+  "captured_at": "2026-11-30T11:25:11.143493+07:00",
   "download_smoke": [
     {
-      "announcement_id": "BLOCKIDX-fe26d9f88657547492195fa0a47d0511",
+      "announcement_id": "BLOCKIDX-e79d0a23ea0c707f040907b374fc2ded",
       "binary_persisted": false,
-      "bytes": 49185,
+      "bytes": 247292,
       "content_type": "application/pdf",
-      "sha256": "f7fb22f7cb75512b35f7f08b9d05fbc65d34ee7e8ab8420bdbc7fc7cec0a7e16",
-      "ticker": "PJAA",
-      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261128_PJAA_E003_7b6c6eca-ffe1-4d03-be7c-f6203de7ea1c-20261128065535.pdf"
+      "sha256": "d869f005bf03312f883667c2df1ab87262eb583bac4cced02e86f21f924cc941",
+      "ticker": "PART",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PART_E009_aa4e6c4e-b1dd-4a0b-bec8-9e8cf2fe749c-20261130111054.pdf"
     },
     {
-      "announcement_id": "BLOCKIDX-90ef5e150278bc22d0a2d71b072b9dd8",
+      "announcement_id": "BLOCKIDX-e79d0a23ea0c707f040907b374fc2ded",
       "binary_persisted": false,
-      "bytes": 40152,
+      "bytes": 227501,
       "content_type": "application/pdf",
-      "sha256": "83621f3a47d9731350609cf2d64128aa900b5f6663f8e4f0d9ca51c4439391cc",
-      "ticker": "XSGO",
-      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261128_XSGO_E043_035679df-40c5-471f-b6dc-3fcc511f0685-20261128002439.pdf"
+      "sha256": "3fdafadfad19a468332ed903224e524026ed6c400ae75474f3d0c5e67ea401d3",
+      "ticker": "PART",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PART_E009_aa4e6c4e-b1dd-4a0b-bec8-9e8cf2fe749c_lamp1-20261130111054.pdf"
     }
   ],
-  "financial_filing_rows": 1,
+  "financial_filing_rows": 0,
   "no_fabricated_evidence": true,
-  "ownership_rows_on_current_page": 1,
+  "ownership_rows_on_current_page": 4,
   "point_in_time_eligible_rows": 10,
   "production_scoring_changed": false,
   "source_page": "https://block.idx.id/id/berita/pengumuman"
