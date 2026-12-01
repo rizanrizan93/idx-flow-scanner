@@ -1,16 +1,16 @@
 {
   "coverage": {
     "core_complete": {
-      "pct": 95.57,
-      "tickers": 669
+      "pct": 99.71,
+      "tickers": 698
     },
     "corporate_action_events": {
       "semantics": "EVENT_DRIVEN_MARKET_WIDE_FEED_NOT_EXPECTED_FOR_EVERY_TICKER",
-      "tickers_with_events": 93
+      "tickers_with_events": 90
     },
     "foreign_flow": {
-      "pct": 95.86,
-      "tickers": 671
+      "pct": 100.0,
+      "tickers": 700
     },
     "free_float": {
       "pct": 0.0,
@@ -19,116 +19,77 @@
       "tickers": 0
     },
     "full_complete_including_ownership": {
-      "pct": 93.0,
-      "tickers": 651
+      "pct": 94.43,
+      "tickers": 661
     },
     "ohlcv": {
       "pct": 99.71,
       "tickers": 698
     },
     "ownership": {
-      "pct": 96.0,
-      "tickers": 672
+      "pct": 94.71,
+      "tickers": 663
     },
     "sector": {
       "pct": 100.0,
       "tickers": 700
     },
     "stock_summary": {
-      "pct": 95.86,
-      "tickers": 671
+      "pct": 100.0,
+      "tickers": 700
     }
   },
-  "generated_at": "2026-11-27T21:38:12.427632+00:00",
+  "generated_at": "2026-12-01T03:16:30.398716+00:00",
   "missing_core_sample": [
-    "AEGS",
-    "ALII",
-    "BAUT",
-    "BBHI",
-    "BBSI",
-    "BMBL",
-    "BTPN",
-    "CASS",
-    "CENT",
-    "ENAK",
-    "IDEA",
-    "INOV",
-    "INPC",
-    "KICI",
-    "KLAS",
-    "LOPI",
-    "MDIY",
-    "MERI",
     "META",
-    "MLBI",
-    "NELY",
-    "NICK",
-    "OPMS",
-    "PJHB",
-    "PLAN",
-    "PTSP",
-    "SCPI",
-    "SILO",
-    "SOTS",
-    "TARA",
-    "TBIG"
+    "SCPI"
   ],
   "missing_full_sample": [
     "AEGS",
     "AIMS",
-    "AKKU",
     "AKSI",
-    "ALII",
-    "ANDI",
-    "BABP",
-    "BAUT",
-    "BBHI",
-    "BBSI",
     "BCAP",
     "BEKS",
+    "BLOG",
     "BLTA",
     "BMBL",
-    "BTPN",
-    "CASS",
-    "CENT",
+    "BNBA",
+    "BNII",
+    "BOLT",
+    "BSWD",
+    "CINT",
+    "DCII",
+    "DNET",
     "DOOH",
-    "ENAK",
-    "FITT",
+    "ECII",
+    "ESTA",
     "HRME",
-    "IDEA",
-    "INOV",
-    "INPC",
+    "INPS",
     "IPTV",
-    "KICI",
-    "KLAS",
-    "LOPI",
-    "MDIY",
-    "MERI",
+    "MCOR",
+    "MDLN",
     "META",
-    "MLBI",
-    "NELY",
-    "NICK",
-    "OPMS",
-    "PBRX",
-    "PJHB",
+    "PJAA",
     "PLAN",
-    "PNIN",
     "PTSP",
-    "PURA",
     "SAFE",
     "SAPX",
     "SCPI",
-    "SILO",
-    "SOTS",
-    "TARA",
-    "TBIG",
-    "UNSP"
+    "SDRA",
+    "SPRE",
+    "SSTM",
+    "TNCA",
+    "TRIM",
+    "TRIS",
+    "UNSP",
+    "WINE",
+    "YULE"
   ],
   "provider_status": {
-    "capital_actions": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
-    "foreign_flow": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
-    "ownership": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
-    "stock_summary": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted"
+    "capital_actions": "UPDATED",
+    "foreign_flow": "PRESERVED",
+    "ownership": "UPDATED_PROFILE_FALLBACK",
+    "stock_summary": "UPDATED"
   },
   "readiness_contract": {
     "core_target_pct": 95.0,

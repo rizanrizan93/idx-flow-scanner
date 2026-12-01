@@ -5,50 +5,331 @@
     "providers": [],
     "status": "RETIRED"
   },
-  "generated_at": "2026-11-27T21:38:10.958680+00:00",
-  "target_trade_date": "2026-11-27",
+  "generated_at": "2026-12-01T03:13:43.021177+00:00",
+  "target_trade_date": "2026-11-30",
   "universe_count": 700,
   "zapi_capital_actions": {
-    "days": 76,
-    "details": {},
-    "freshest": "2026-10-02",
-    "rows": 150,
-    "status": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
-    "tickers": 93,
+    "days": 101,
+    "details": {
+      "feeds": {
+        "additional-listings": {
+          "api_calls": 4,
+          "rows": 22,
+          "status": "UPDATED"
+        },
+        "issued-history": {
+          "api_calls": 4,
+          "rows": 1782,
+          "status": "UPDATED"
+        },
+        "rights-offerings": {
+          "api_calls": 4,
+          "rows": 2,
+          "status": "UPDATED"
+        },
+        "stock-splits": {
+          "api_calls": 4,
+          "rows": 0,
+          "status": "UPDATED"
+        }
+      },
+      "status": "UPDATED"
+    },
+    "freshest": "2026-12-01",
+    "rows": 236,
+    "status": "UPDATED",
+    "tickers": 129,
     "token_present": true,
-    "upcoming_events": 0
+    "upcoming_events": 2
   },
   "zapi_idx_foreign": {
-    "days": 37,
+    "days": 55,
     "flow_unit": "SHARES",
-    "freshest": "2026-10-02",
+    "freshest": "2026-11-30",
     "refresh_mode": "INCREMENTAL_AFTER_BOOTSTRAP",
-    "rows": 20481,
-    "status": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
+    "rows": 33410,
+    "status": "PRESERVED",
     "target_history_days": 20,
-    "tickers": 671,
+    "tickers": 700,
     "token_present": true
   },
   "zapi_ownership": {
-    "days": 3,
-    "details": {},
-    "freshest": "2026-10-02",
-    "latest_report_date": "2026-10-02",
+    "days": 4,
+    "details": {
+      "fallback": {
+        "per_ticker": {
+          "ACES": {
+            "rows": 8,
+            "status": "UPDATED"
+          },
+          "AHAP": {
+            "rows": 14,
+            "status": "UPDATED"
+          },
+          "AMRT": {
+            "rows": 10,
+            "status": "UPDATED"
+          },
+          "ANDI": {
+            "rows": 6,
+            "status": "UPDATED"
+          },
+          "ASII": {
+            "rows": 12,
+            "status": "UPDATED"
+          },
+          "BBCA": {
+            "rows": 20,
+            "status": "UPDATED"
+          },
+          "BMTR": {
+            "rows": 8,
+            "status": "UPDATED"
+          },
+          "BRIS": {
+            "rows": 24,
+            "status": "UPDATED"
+          },
+          "BUVA": {
+            "rows": 10,
+            "status": "UPDATED"
+          },
+          "CCSI": {
+            "rows": 18,
+            "status": "UPDATED"
+          },
+          "CPRO": {
+            "rows": 9,
+            "status": "UPDATED"
+          },
+          "DKFT": {
+            "rows": 7,
+            "status": "UPDATED"
+          },
+          "EAST": {
+            "rows": 9,
+            "status": "UPDATED"
+          },
+          "ELIT": {
+            "rows": 9,
+            "status": "UPDATED"
+          },
+          "ELTY": {
+            "rows": 7,
+            "status": "UPDATED"
+          },
+          "EXCL": {
+            "rows": 25,
+            "status": "UPDATED"
+          },
+          "FUJI": {
+            "rows": 8,
+            "status": "UPDATED"
+          },
+          "FUTR": {
+            "rows": 10,
+            "status": "UPDATED"
+          },
+          "FWCT": {
+            "rows": 9,
+            "status": "UPDATED"
+          },
+          "IDEA": {
+            "rows": 5,
+            "status": "UPDATED"
+          },
+          "IKAI": {
+            "rows": 9,
+            "status": "UPDATED"
+          },
+          "INDF": {
+            "rows": 7,
+            "status": "UPDATED"
+          },
+          "INDY": {
+            "rows": 18,
+            "status": "UPDATED"
+          },
+          "INTP": {
+            "rows": 18,
+            "status": "UPDATED"
+          },
+          "KDTN": {
+            "rows": 6,
+            "status": "UPDATED"
+          },
+          "KLBF": {
+            "rows": 18,
+            "status": "UPDATED"
+          },
+          "KREN": {
+            "rows": 9,
+            "status": "UPDATED"
+          },
+          "LOPI": {
+            "rows": 6,
+            "status": "UPDATED"
+          },
+          "LUCY": {
+            "rows": 10,
+            "status": "UPDATED"
+          },
+          "MAPA": {
+            "rows": 11,
+            "status": "UPDATED"
+          },
+          "MBMA": {
+            "rows": 8,
+            "status": "UPDATED"
+          },
+          "MDKA": {
+            "rows": 14,
+            "status": "UPDATED"
+          },
+          "MEDC": {
+            "rows": 15,
+            "status": "UPDATED"
+          },
+          "MGNA": {
+            "rows": 5,
+            "status": "UPDATED"
+          },
+          "MPMX": {
+            "rows": 13,
+            "status": "UPDATED"
+          },
+          "MUTU": {
+            "rows": 14,
+            "status": "UPDATED"
+          },
+          "MYOR": {
+            "rows": 8,
+            "status": "UPDATED"
+          },
+          "OKAS": {
+            "rows": 13,
+            "status": "UPDATED"
+          },
+          "OLIV": {
+            "rows": 10,
+            "status": "UPDATED"
+          },
+          "PBRX": {
+            "rows": 5,
+            "status": "UPDATED"
+          },
+          "PGAS": {
+            "rows": 17,
+            "status": "UPDATED"
+          },
+          "PGEO": {
+            "rows": 15,
+            "status": "UPDATED"
+          },
+          "PGJO": {
+            "rows": 4,
+            "status": "UPDATED"
+          },
+          "POLA": {
+            "rows": 6,
+            "status": "UPDATED"
+          },
+          "PTRO": {
+            "rows": 16,
+            "status": "UPDATED"
+          },
+          "PWON": {
+            "rows": 7,
+            "status": "UPDATED"
+          },
+          "RANS": {
+            "rows": 6,
+            "status": "UPDATED"
+          },
+          "RELF": {
+            "rows": 10,
+            "status": "UPDATED"
+          },
+          "RMKO": {
+            "rows": 5,
+            "status": "UPDATED"
+          },
+          "SATU": {
+            "rows": 12,
+            "status": "UPDATED"
+          },
+          "SMGR": {
+            "rows": 17,
+            "status": "UPDATED"
+          },
+          "SQMI": {
+            "rows": 6,
+            "status": "UPDATED"
+          },
+          "SULI": {
+            "rows": 14,
+            "status": "UPDATED"
+          },
+          "TGUK": {
+            "rows": 8,
+            "status": "UPDATED"
+          },
+          "TIRA": {
+            "rows": 5,
+            "status": "UPDATED"
+          },
+          "TOWR": {
+            "rows": 12,
+            "status": "UPDATED"
+          },
+          "TUGU": {
+            "rows": 15,
+            "status": "UPDATED"
+          },
+          "UNIQ": {
+            "rows": 9,
+            "status": "UPDATED"
+          },
+          "WBSA": {
+            "rows": 10,
+            "status": "UPDATED"
+          },
+          "WIIM": {
+            "rows": 7,
+            "status": "UPDATED"
+          }
+        },
+        "requests_attempted": 60,
+        "requests_succeeded": 60,
+        "rows": 644,
+        "snapshot_date": "2026-11-30",
+        "source": "ZAPI_COMPANY_PROFILE_SHAREHOLDERS",
+        "status": "UPDATED",
+        "tickers_requested": 60,
+        "tickers_with_rows": 60
+      },
+      "primary": {
+        "source": "ZAPI_OWNERSHIP_FILES",
+        "status": "UNAVAILABLE: ownership file HTTP 403"
+      }
+    },
+    "freshest": "2026-11-30",
+    "latest_report_date": "2026-11-30",
     "refresh_policy": "WEEKLY_WEEKDAY_0_OR_MISSING",
-    "report_periods": 3,
-    "rows": 1383,
-    "status": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
-    "tickers": 155,
+    "report_periods": 4,
+    "rows": 1975,
+    "status": "UPDATED_PROFILE_FALLBACK",
+    "tickers": 209,
     "token_present": true
   },
   "zapi_stock_summary": {
     "days": 1,
-    "free_float_structure_rows": 671,
-    "freshest": "2026-10-02",
-    "rows": 671,
-    "selected_trade_date": null,
-    "status": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
-    "tickers": 671,
+    "free_float_structure_rows": 700,
+    "freshest": "2026-11-30",
+    "rows": 700,
+    "selected_trade_date": "2026-11-30",
+    "status": "UPDATED",
+    "tickers": 700,
     "token_present": true
   }
 }
