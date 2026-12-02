@@ -19,16 +19,16 @@
       "tickers": 0
     },
     "full_complete_including_ownership": {
-      "pct": 94.43,
-      "tickers": 661
+      "pct": 95.0,
+      "tickers": 665
     },
     "ohlcv": {
       "pct": 99.71,
       "tickers": 698
     },
     "ownership": {
-      "pct": 94.71,
-      "tickers": 663
+      "pct": 95.29,
+      "tickers": 667
     },
     "sector": {
       "pct": 100.0,
@@ -39,7 +39,7 @@
       "tickers": 700
     }
   },
-  "generated_at": "2026-12-01T03:16:30.398716+00:00",
+  "generated_at": "2026-12-02T11:28:15.443181+00:00",
   "missing_core_sample": [
     "META",
     "SCPI"
@@ -48,41 +48,37 @@
     "AEGS",
     "AIMS",
     "AKSI",
-    "BCAP",
+    "AMAR",
     "BEKS",
     "BLOG",
-    "BLTA",
     "BMBL",
     "BNBA",
     "BNII",
-    "BOLT",
-    "BSWD",
-    "CINT",
-    "DCII",
-    "DNET",
+    "BNLI",
+    "CASA",
     "DOOH",
     "ECII",
+    "ENAK",
     "ESTA",
-    "HRME",
+    "HGII",
     "INPS",
-    "IPTV",
+    "KMTR",
+    "LMAX",
     "MCOR",
-    "MDLN",
     "META",
-    "PJAA",
     "PLAN",
+    "PNIN",
     "PTSP",
-    "SAFE",
+    "PURA",
     "SAPX",
     "SCPI",
     "SDRA",
+    "SFAN",
     "SPRE",
     "SSTM",
-    "TNCA",
-    "TRIM",
+    "TFCO",
     "TRIS",
     "UNSP",
-    "WINE",
     "YULE"
   ],
   "provider_status": {
