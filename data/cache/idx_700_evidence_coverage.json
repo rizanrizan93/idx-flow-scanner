@@ -1,16 +1,16 @@
 {
   "coverage": {
     "core_complete": {
-      "pct": 99.71,
-      "tickers": 698
+      "pct": 96.57,
+      "tickers": 676
     },
     "corporate_action_events": {
       "semantics": "EVENT_DRIVEN_MARKET_WIDE_FEED_NOT_EXPECTED_FOR_EVERY_TICKER",
-      "tickers_with_events": 90
+      "tickers_with_events": 91
     },
     "foreign_flow": {
-      "pct": 100.0,
-      "tickers": 700
+      "pct": 96.86,
+      "tickers": 678
     },
     "free_float": {
       "pct": 0.0,
@@ -19,73 +19,105 @@
       "tickers": 0
     },
     "full_complete_including_ownership": {
-      "pct": 95.0,
-      "tickers": 665
+      "pct": 93.57,
+      "tickers": 655
     },
     "ohlcv": {
-      "pct": 99.71,
-      "tickers": 698
+      "pct": 96.57,
+      "tickers": 676
     },
     "ownership": {
-      "pct": 95.29,
-      "tickers": 667
+      "pct": 95.57,
+      "tickers": 669
     },
     "sector": {
       "pct": 100.0,
       "tickers": 700
     },
     "stock_summary": {
-      "pct": 100.0,
-      "tickers": 700
+      "pct": 96.86,
+      "tickers": 678
     }
   },
-  "generated_at": "2026-12-02T11:28:15.443181+00:00",
+  "generated_at": "2026-12-03T15:19:55.588604+00:00",
   "missing_core_sample": [
+    "APIC",
+    "ASRM",
+    "BPII",
+    "BUKK",
+    "DNET",
+    "FUJI",
+    "INAI",
+    "INPC",
+    "ISEA",
+    "JAYA",
+    "KICI",
+    "KLAS",
+    "MDLN",
     "META",
-    "SCPI"
+    "NINE",
+    "PANS",
+    "PJHB",
+    "RONY",
+    "SCPI",
+    "SHID",
+    "SNLK",
+    "TNCA",
+    "WEHA",
+    "YOII"
   ],
   "missing_full_sample": [
     "AEGS",
     "AIMS",
-    "AKSI",
-    "AMAR",
+    "APIC",
+    "ASRM",
     "BEKS",
     "BLOG",
     "BMBL",
     "BNBA",
     "BNII",
     "BNLI",
-    "CASA",
+    "BPII",
+    "BUKK",
+    "DNET",
     "DOOH",
-    "ECII",
-    "ENAK",
     "ESTA",
+    "FUJI",
     "HGII",
+    "INAI",
+    "INPC",
     "INPS",
-    "KMTR",
-    "LMAX",
-    "MCOR",
+    "ISEA",
+    "JAYA",
+    "KICI",
+    "KLAS",
+    "MDLN",
     "META",
+    "NINE",
+    "PANS",
+    "PJHB",
     "PLAN",
-    "PNIN",
     "PTSP",
     "PURA",
+    "RONY",
     "SAPX",
     "SCPI",
     "SDRA",
     "SFAN",
+    "SHID",
+    "SNLK",
     "SPRE",
-    "SSTM",
     "TFCO",
-    "TRIS",
+    "TNCA",
     "UNSP",
-    "YULE"
+    "WEHA",
+    "YOII"
   ],
   "provider_status": {
-    "capital_actions": "UPDATED",
-    "foreign_flow": "PRESERVED",
-    "ownership": "UPDATED_PROFILE_FALLBACK",
-    "stock_summary": "UPDATED"
+    "capital_actions": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
+    "foreign_flow": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
+    "ownership": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
+    "stock_summary": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted"
   },
   "readiness_contract": {
     "core_target_pct": 95.0,
