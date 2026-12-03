@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T11:10:37.565571+00:00",
-  "latest_trade_date": "2026-12-02",
+  "generated_at": "2026-12-03T15:18:10.865192+00:00",
+  "latest_trade_date": "2026-12-03",
   "minimum_bars": 80,
   "period": "1y",
   "recent_mirror_bars_per_ticker": 10,
@@ -20,8 +20,8 @@
   "sector_enrichment": {
     "coverage_pct": 100.0,
     "known": 700,
-    "requests": 4,
-    "resolved": 4,
+    "requests": 6,
+    "resolved": 6,
     "source": "STOCKANALYSIS_PROFILE_FALLBACK_ONLY_FOR_UNKNOWN",
     "status": "UPDATED",
     "unknown": 0
