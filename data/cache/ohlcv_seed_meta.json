@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:31:46.810627+00:00",
+  "generated_at": "2026-12-08T23:46:33.992868+00:00",
   "latest_trade_date": "2026-12-08",
   "minimum_bars": 80,
   "period": "1y",
@@ -20,8 +20,8 @@
   "sector_enrichment": {
     "coverage_pct": 100.0,
     "known": 700,
-    "requests": 3,
-    "resolved": 3,
+    "requests": 1,
+    "resolved": 1,
     "source": "STOCKANALYSIS_PROFILE_FALLBACK_ONLY_FOR_UNKNOWN",
     "status": "UPDATED",
     "unknown": 0
