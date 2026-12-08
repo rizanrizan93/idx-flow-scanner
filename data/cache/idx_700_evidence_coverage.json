@@ -1,16 +1,16 @@
 {
   "coverage": {
     "core_complete": {
-      "pct": 95.86,
-      "tickers": 671
+      "pct": 96.43,
+      "tickers": 675
     },
     "corporate_action_events": {
       "semantics": "EVENT_DRIVEN_MARKET_WIDE_FEED_NOT_EXPECTED_FOR_EVERY_TICKER",
-      "tickers_with_events": 88
+      "tickers_with_events": 92
     },
     "foreign_flow": {
-      "pct": 96.14,
-      "tickers": 673
+      "pct": 96.71,
+      "tickers": 677
     },
     "free_float": {
       "pct": 0.0,
@@ -19,92 +19,86 @@
       "tickers": 0
     },
     "full_complete_including_ownership": {
-      "pct": 93.14,
-      "tickers": 652
+      "pct": 93.43,
+      "tickers": 654
     },
     "ohlcv": {
       "pct": 99.71,
       "tickers": 698
     },
     "ownership": {
-      "pct": 96.0,
-      "tickers": 672
+      "pct": 96.43,
+      "tickers": 675
     },
     "sector": {
       "pct": 100.0,
       "tickers": 700
     },
     "stock_summary": {
-      "pct": 96.14,
-      "tickers": 673
+      "pct": 96.71,
+      "tickers": 677
     }
   },
-  "generated_at": "2026-12-04T21:12:21.362613+00:00",
+  "generated_at": "2026-12-08T02:34:56.918778+00:00",
   "missing_core_sample": [
-    "AGRS",
-    "APIC",
+    "AKKU",
+    "BAJA",
     "BBSI",
-    "CARS",
     "CASS",
-    "DCII",
-    "DNET",
-    "FITT",
+    "ENZO",
     "FUJI",
-    "HAIS",
     "HELI",
+    "IDEA",
     "INPC",
-    "ISEA",
+    "IPTV",
+    "KAEF",
     "KICI",
     "KLAS",
-    "LAPD",
-    "LIVE",
+    "KPIG",
     "META",
-    "NATO",
+    "MORA",
+    "NELY",
     "NINE",
-    "PGUN",
     "PJHB",
-    "PNBS",
     "SCPI",
-    "SHID",
     "SNLK",
+    "TAMU",
+    "TARA",
     "VERN",
-    "VRNA",
-    "WOOD"
+    "YOII"
   ],
   "missing_full_sample": [
     "AEGS",
-    "AGRS",
     "AIMS",
-    "APIC",
+    "AKKU",
+    "AKSI",
+    "BABP",
+    "BAJA",
     "BBSI",
+    "BCAP",
     "BEKS",
     "BMBL",
-    "BNBA",
+    "BNII",
     "BNLI",
-    "CARS",
     "CASS",
-    "DCII",
-    "DNET",
     "DOOH",
-    "FITT",
+    "ENAK",
+    "ENZO",
     "FUJI",
-    "HAIS",
     "HELI",
+    "IDEA",
     "INPC",
-    "INPS",
-    "ISEA",
+    "IPTV",
+    "KAEF",
     "KICI",
     "KLAS",
-    "LAPD",
-    "LIVE",
-    "MCOR",
+    "KPIG",
     "META",
-    "NATO",
+    "MORA",
+    "NELY",
     "NINE",
-    "PGUN",
     "PJHB",
     "PLAN",
-    "PNBS",
     "PNIN",
     "PTSP",
     "PURA",
@@ -112,14 +106,14 @@
     "SCPI",
     "SDRA",
     "SFAN",
-    "SHID",
     "SNLK",
     "SPRE",
+    "TAMU",
+    "TARA",
     "TFCO",
     "UNSP",
     "VERN",
-    "VRNA",
-    "WOOD"
+    "YOII"
   ],
   "provider_status": {
     "capital_actions": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",

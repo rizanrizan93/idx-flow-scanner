@@ -5,28 +5,28 @@
     "providers": [],
     "status": "RETIRED"
   },
-  "generated_at": "2026-12-04T21:12:18.770525+00:00",
-  "target_trade_date": "2026-12-04",
+  "generated_at": "2026-12-08T02:34:54.523409+00:00",
+  "target_trade_date": "2026-12-07",
   "universe_count": 700,
   "zapi_capital_actions": {
-    "days": 88,
+    "days": 89,
     "details": {},
     "freshest": "2026-12-01",
-    "rows": 192,
+    "rows": 197,
     "status": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
-    "tickers": 88,
+    "tickers": 92,
     "token_present": true,
     "upcoming_events": 0
   },
   "zapi_idx_foreign": {
-    "days": 54,
+    "days": 52,
     "flow_unit": "SHARES",
     "freshest": "2026-12-02",
     "refresh_mode": "INCREMENTAL_AFTER_BOOTSTRAP",
-    "rows": 32611,
+    "rows": 31980,
     "status": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
     "target_history_days": 20,
-    "tickers": 673,
+    "tickers": 677,
     "token_present": true
   },
   "zapi_ownership": {
@@ -36,19 +36,19 @@
     "latest_report_date": "2026-12-02",
     "refresh_policy": "WEEKLY_WEEKDAY_0_OR_MISSING",
     "report_periods": 5,
-    "rows": 2454,
+    "rows": 2449,
     "status": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
-    "tickers": 260,
+    "tickers": 259,
     "token_present": true
   },
   "zapi_stock_summary": {
     "days": 1,
-    "free_float_structure_rows": 673,
+    "free_float_structure_rows": 677,
     "freshest": "2026-12-02",
-    "rows": 673,
+    "rows": 677,
     "selected_trade_date": null,
     "status": "QUOTA_EXHAUSTED: Zapi rate/monthly quota exhausted",
-    "tickers": 673,
+    "tickers": 677,
     "token_present": true
   }
 }
